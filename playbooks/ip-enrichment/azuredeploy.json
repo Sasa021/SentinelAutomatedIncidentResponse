@@ -329,7 +329,7 @@
                       },
                       "inputs": {
                         "name": "summary",
-                        "value": "@{concat('IP: ', coalesce(items('For_each_IP')?['Address'], 'unknown'), '<br>AbuseIPDB request failed. No score was added. Open the Logic App run and read the HTTP status there. Do not copy request headers into your notes. They contain the API key.<br><br>')}"
+                        "value": "@{concat('IP: ', coalesce(items('For_each_IP')?['Address'], 'unknown'), '<br>AbuseIPDB request failed. No score was added. Open the Logic App run and read the HTTP status there. Do not copy request headers into my notes. They contain the API key.<br><br>')}"
                       }
                     }
                   }

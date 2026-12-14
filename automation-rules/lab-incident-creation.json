@@ -34,7 +34,7 @@
       "type": "bool",
       "defaultValue": false,
       "metadata": {
-        "description": "Leave false until the playbooks are authorized and you are ready to test. Disable it again after the test."
+        "description": "Leave false until the playbooks are authorized and I am ready to test. Disable it again after the test."
       }
     },
     "titleContains": {

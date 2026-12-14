@@ -8,7 +8,7 @@
     "prerequisites": [
       "Existing Microsoft Sentinel workspace",
       "Microsoft Sentinel Responder for the playbook managed identity",
-      "Entra object id of a lab analyst account you control"
+      "Entra object id of a lab analyst account I control"
     ]
   },
   "parameters": {
@@ -216,7 +216,7 @@
               "inputs": {
                 "body": {
                   "incidentArmId": "@triggerBody()?['object']?['id']",
-                  "message": "<p>Lab playbook could not update the owner, severity, or status. Open the Logic App run. If the owner fields were rejected, set the owner in the designer from your lab analyst account and save. This comment does not contain a secret.</p>"
+                  "message": "<p>Lab playbook could not update the owner, severity, or status. Open the Logic App run. If the owner fields were rejected, set the owner in the designer from my lab analyst account and save. This comment does not contain a secret.</p>"
                 },
                 "host": {
                   "connection": {

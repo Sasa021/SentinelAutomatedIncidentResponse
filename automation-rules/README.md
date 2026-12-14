@@ -15,18 +15,18 @@ Create the rule in Microsoft Sentinel, under Automation, after the playbooks are
 | Action 2 | Run playbook `pb-lab-assign-severity` |
 | Action 3 | Run playbook `pb-lab-teams-card` |
 | Order | `100` |
-| Expiration | The day after you plan to finish the lab, if the field is shown |
+| Expiration | The day after I plan to finish the lab, if the field is shown |
 | Enabled | Only during the test window in [docs/testing.md](../docs/testing.md) |
 
 Sentinel starts the playbooks in that order. It does not wait for one Logic App run to finish before it starts the next. The Teams card can arrive before the comment or the severity change. Confirm both on the incident.
 
-Do not delete the title condition to "make it fire". If a test incident title does not match, copy the title you see and update the condition so it still matches only that lab rule.
+Do not delete the title condition to "make it fire". If a test incident title does not match, copy the title I see and update the condition so it still matches only that lab rule.
 
 ## Permission for Sentinel to run playbooks
 
-Your user needs **Microsoft Sentinel Contributor** to attach a playbook to the rule.
+My user needs **Microsoft Sentinel Contributor** to attach a playbook to the rule.
 
-Microsoft Sentinel uses its own service principal, **Azure Security Insights**, to start incident playbooks. That principal needs **Microsoft Sentinel Automation Contributor** on the resource group that contains the playbooks. The role is for that service principal. Do not assign it to your user as a substitute.
+Microsoft Sentinel uses its own service principal, **Azure Security Insights**, to start incident playbooks. That principal needs **Microsoft Sentinel Automation Contributor** on the resource group that contains the playbooks. The role is for that service principal. Do not assign it to my user as a substitute.
 
 Grant it from the product blade:
 
@@ -34,7 +34,7 @@ Grant it from the product blade:
 2. Select the resource group that contains `pb-lab-ip-enrichment`, `pb-lab-assign-severity`, and `pb-lab-teams-card`.
 3. Grant permission.
 
-You need **Owner** or **User Access Administrator** on that resource group for the button to work. Contributor alone cannot assign roles.
+I need **Owner** or **User Access Administrator** on that resource group for the button to work. Contributor alone cannot assign roles.
 
 Confirm on the resource group, Access control (IAM), that **Microsoft Sentinel Automation Contributor** is assigned to **Azure Security Insights**. The built in role definition id is `f4c81013-99ee-4d62-a7ee-b3f1f648599a`. Select the role by name in the portal.
 
@@ -58,7 +58,7 @@ Portal path for each Logic App:
 3. Scope: Resource group for the Sentinel roles. For the Key Vault role, set the scope to the vault.
 4. Save.
 
-Azure CLI equivalent, after you copy the principal id from the deployment outputs. Do not commit the command with real ids.
+Azure CLI equivalent, after I copy the principal id from the deployment outputs. Do not commit the command with real ids.
 
 ```bash
 az role assignment create \
@@ -93,4 +93,4 @@ az deployment group create \
 
 Leave `isEnabled=false` until [docs/testing.md](../docs/testing.md) says to enable it. If the deployment returns an error about scope or api version, skip the file and use the portal settings above. Do not remove the title condition to get a successful wider rule.
 
-The template does not grant Automation Contributor. Use the Playbook permissions button even if you deploy the JSON.
+The template does not grant Automation Contributor. Use the Playbook permissions button even if I deploy the JSON.

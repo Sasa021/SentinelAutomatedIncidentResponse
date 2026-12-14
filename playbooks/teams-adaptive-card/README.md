@@ -14,7 +14,7 @@ Severity on the card is the value at the moment Sentinel starts the playbook. Th
 | `teamId` | yes | none. The `groupId` from the channel link |
 | `channelId` | yes | none. The channel id from the channel link |
 
-There is no webhook URL in this template. The Teams connection uses a user sign in, which you authorize in the portal after deployment. That consent is stored by Azure as a connection. Do not export the connection and commit it.
+There is no webhook URL in this template. The Teams connection uses a user sign in, which I authorize in the portal after deployment. That consent is stored by Azure as a connection. Do not export the connection and commit it.
 
 ## After deployment
 
@@ -25,6 +25,6 @@ There is no webhook URL in this template. The Teams connection uses a user sign 
 
 ## Cost
 
-Teams needs a work or school account in the lab tenant. A Microsoft 365 Developer Program sandbox is the free option if you are eligible. Read the current program terms. Sandboxes can expire. Do not buy a Microsoft 365 licence for this lab.
+Teams needs a work or school account in the lab tenant. A Microsoft 365 Developer Program sandbox is the free option if I am eligible. Read the current program terms. Sandboxes can expire. Do not buy a Microsoft 365 licence for this lab.
 
-The Logic App is still billed per action. Delete it with the other playbooks when you finish.
+The Logic App is still billed per action. Delete it with the other playbooks when I finish.
