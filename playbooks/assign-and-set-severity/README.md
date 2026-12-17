@@ -4,13 +4,13 @@
 
 On incident creation it updates the incident:
 
-- Owner: the lab analyst object id, display name, mail, and user principal name you pass as parameters
-- Severity: `High` unless you change `targetSeverity`
-- Status: `Active` unless you change `targetStatus`
+- Owner: the lab analyst object id, display name, mail, and user principal name I pass as parameters
+- Severity: `High` unless I change `targetSeverity`
+- Status: `Active` unless I change `targetStatus`
 
 It then adds a short comment that states what it requested. It does not close the incident. It does not contain a sample incident or a sample owner.
 
-Use your lab analyst account as the owner. Use a different, non admin test user for the containment drill in the runbook. Do not point this playbook at a user in a tenant you do not control.
+Use my lab analyst account as the owner. Use a different, non admin test user for the containment drill in the runbook. Do not point this playbook at a user in a tenant I do not control.
 
 ## Parameters
 
